@@ -1,0 +1,5 @@
+# backup-scripts (girard-sh2) local ignores
+.direnv/
+dist/
+*.tar.gz
+.env
